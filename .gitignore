@@ -1,0 +1,18 @@
+# Generated files and machine-local settings
+*.class
+build/
+classes/
+node_modules/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local credentials and materials not part of this public source repository
+.env
+.env.*
+*.pem
+*.key
+/Delta/
+*.pdf
+/JavaScript/assignment/source/
+/JavaScript/scratch/
